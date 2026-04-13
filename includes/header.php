@@ -40,6 +40,9 @@ $user = currentUser();
             <li class="nav-item">
                 <a class="nav-link" href="<?= BASE_URL ?>pages/settlements.php"><i class="bi bi-arrow-left-right"></i> Settlements</a>
             </li>
+            <li class="nav-item">
+                <a class="nav-link" href="<?= BASE_URL ?>pages/report.php"><i class="bi bi-file-earmark-spreadsheet"></i> XLS Report</a>
+            </li>
         </ul>
         <ul class="navbar-nav ms-auto">
             <li class="nav-item dropdown">
