@@ -1,0 +1,85 @@
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar-brand {
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+    font-weight: 600;
+}
+
+.stat-card {
+    border-left: 4px solid;
+    padding: 20px;
+}
+
+.stat-card.swb { border-color: #0d6efd; }
+.stat-card.vihang { border-color: #198754; }
+.stat-card.total { border-color: #ffc107; }
+.stat-card.pending { border-color: #dc3545; }
+
+.stat-card .stat-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.stat-card .stat-label {
+    font-size: 0.85rem;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-internal { background-color: #0d6efd; }
+.badge-outsourced { background-color: #6f42c1; }
+
+.table th {
+    background-color: #f8f9fa;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #6c757d;
+}
+
+.split-preview {
+    background: linear-gradient(135deg, #e8f4fd, #e8f8ee);
+    border-radius: 10px;
+    padding: 15px 20px;
+}
+
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 16px;
+    padding: 40px;
+    background: white;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.login-card .brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.amount-positive { color: #198754; font-weight: 600; }
+.amount-negative { color: #dc3545; font-weight: 600; }
